@@ -2,11 +2,30 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      // Live Pixel controls when the documented OpenAI loader runs.
+      window.loadOpenAIPixel = function () {
+        return (function (w, d, s, u) {
+          if (w.oaiq) return;
+          var q = function () {
+            q.q.push(arguments);
+          };
+          q.q = [];
+          w.oaiq = q;
+          var js = d.createElement(s);
+          js.async = true;
+          js.src = u;
+          var f = d.getElementsByTagName(s)[0];
+          f.parentNode.insertBefore(js, f);
+          return js; // Let the Debug console observe load and error.
+        })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+      };
+    </script>
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="robots" content="noindex" />
     <link rel="icon" href="./mark.svg" />
     <title>Nano Motion — Performance Apparel</title>
-    <script type="module" crossorigin src="./assets/index-B4Pa37o6.js"></script>
+    <script type="module" crossorigin src="./assets/index-CbJbyidA.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Cnp2HTEV.css">
   </head>
   <body style="margin: 0">
